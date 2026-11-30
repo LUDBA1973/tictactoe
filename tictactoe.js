@@ -8,7 +8,6 @@ let toss = prompt("choose heads or tails: ").toLocaleLowerCase();
 let a = Math.floor(Math.random() * 2);
 console.log("Coin toss result: " + a);
 let coin= "";
-// UC 3 - choose X or O
 let turn ="";
 if (a == 0) {
   coin = "heads";
@@ -23,7 +22,7 @@ if (toss === coin) {
     turn = "computer";
     console.log("Computer won the toss and plays first!");
 }
-
+// UC 3 - choose X or O
 let playerSymbol = "";
 let computerSymbol = "";
 if (turn === "player") {
