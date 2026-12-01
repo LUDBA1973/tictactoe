@@ -1,3 +1,4 @@
+while (true) {
 // UC 1 - start fresh with a reset board
 let board = ["1", "2", "3", "4", "5", "6", "7", "8", "9"];
 console.log("Board has been reset!");
@@ -192,5 +193,12 @@ if (winner === 1) {
         turn = "player";
     }
     console.log("Next turn:", turn);
+}
+}
+// play again prompt
+let playAgain = prompt("Do you want to play again? (yes/no): ").toLowerCase();
+if (playAgain !== "yes" && playAgain !== "") {
+    console.log("Thanks for playing!");
+    break;
 }
 }
