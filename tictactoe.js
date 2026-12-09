@@ -13,7 +13,7 @@ function showBoard(board) {
 }
 
 // Plays one turn and runs the callback after
-function handleTurn(board, turn, playerSymbol, computerSymbol, callback) {
+function handleTurn(board, turn, playerSymbol, computerSymbol, showBoard) {
     if (turn === "player") {
         while (true) {
             let cell = Number(prompt("Choose an available cell (1-9): "));
@@ -27,7 +27,7 @@ function handleTurn(board, turn, playerSymbol, computerSymbol, callback) {
     } else {
         computerMove(board, computerSymbol, playerSymbol);
     }
-    callback(board);
+    showBoard(board);
 }
 
 while (true) {
